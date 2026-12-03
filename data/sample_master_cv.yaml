@@ -1,0 +1,369 @@
+# =============================================================================
+# SAMPLE MASTER CV - Alex Morgan
+# Fictional example for the public repository.
+# All names, employers, URLs, dates and achievements below are illustrative.
+# =============================================================================
+
+meta:
+  schema_version: 1
+  last_reviewed: 2026-11-25
+  max_pages: 2
+  page_size: A4
+
+tag_vocabulary:
+  - frontend
+  - backend
+  - fullstack
+  - database
+  - data-modeling
+  - oracle
+  - apex
+  - sap
+  - erp
+  - devops
+  - testing
+  - security
+  - microservices
+  - api
+  - analytics
+  - business-process
+  - integration
+  - java
+  - android
+  - firebase
+  - ai
+  - ml
+  - research
+  - computer-vision
+  - c-cpp
+  - teamwork
+  - solo
+
+profile:
+  name: "Alex Morgan"
+  location: "Porto, Portugal"
+  email: "alex.morgan@example.com"
+  phone: "+351 900 000 001"
+  github: "https://github.com/alex-morgan-example"
+  linkedin: "https://www.linkedin.com/in/alex-morgan-example/"
+  work_model_preference: "hybrid or on-site"
+  driving_licence: "B"
+  interests: ["running", "photography", "board games", "cycling"]
+  show_interests_by_default: false
+
+headlines:
+  - id: hl_fullstack
+    text: "Full-Stack Developer | React - TypeScript - Node.js - Oracle APEX"
+    tags: [fullstack, frontend, backend, oracle, apex]
+  - id: hl_oracle
+    text: "Oracle APEX / PL-SQL Developer | Full-Stack (React, Node.js)"
+    tags: [oracle, apex, database]
+  - id: hl_erp
+    text: "Software Developer | Oracle APEX - SAP - REST APIs"
+    tags: [sap, erp, oracle, integration]
+
+summaries:
+  - id: sum_fullstack
+    text: "Full-stack developer with React, TypeScript, Node.js, Oracle APEX and SQL experience gained through three internships."
+    tags: [fullstack, frontend, backend, oracle]
+  - id: sum_oracle
+    text: "Developer with Oracle APEX and SQL experience, including database and application delivery for a business client."
+    tags: [oracle, apex, database]
+  - id: sum_erp_integration
+    text: "Developer with experience across Oracle APEX, SAP processes and full-stack web development."
+    tags: [sap, erp, integration, business-process]
+  - id: sum_ai_adjacent
+    text: "Full-stack developer contributing to a university research project on preference modelling."
+    tags: [ai, ml, research, fullstack]
+    note: "Use 'contributing' or 'planning' rather than claiming that a model was completed."
+
+experience:
+  - id: exp_northstar
+    role: "Research Intern, Software Development"
+    role_note: "Internship role within a university-industry research project."
+    organization: "Northstar Research Lab"
+    location: "Porto, Portugal"
+    start: 2026-04
+    end: 2026-06
+    type: "research internship"
+    client: "GreenCycle Cooperative"
+    status_of_work: "Proof of concept delivered and reviewed with the client."
+    stack: ["Oracle APEX", "Oracle Database", "PL/SQL", "SQL"]
+    bullets:
+      - id: north_1
+        text: "Built a proof-of-concept Oracle APEX application for a recycling cooperative to track collection items and repair events."
+        tags: [oracle, apex, fullstack, business-process]
+        priority: 1
+      - id: north_2
+        text: "Designed an Oracle database with 18 tables, constraints and audit triggers covering inventory, repairs and partner organisations."
+        tags: [oracle, database, data-modeling]
+        priority: 1
+      - id: north_3
+        text: "Implemented intake workflows, repair stages and partner request tracking."
+        tags: [apex, backend, business-process]
+        priority: 2
+      - id: north_4
+        text: "Created dashboards for item type, weight and process status."
+        tags: [apex, analytics, frontend]
+        priority: 2
+
+  - id: exp_pixelworks
+    role: "Full Stack Developer (Intern)"
+    organization: "Pixelworks Solutions"
+    location: "Braga, Portugal"
+    start: 2025-03
+    end: 2025-09
+    type: "internship"
+    status_of_work: "Interactive prototype using a sample dataset; not deployed to production."
+    stack: ["React", "TypeScript", "Node.js", "Express", "REST API", "React Context"]
+    bullets:
+      - id: pix_1
+        text: "Built a prototype data dashboard with React, TypeScript and a Node.js/Express API."
+        tags: [frontend, backend, fullstack, analytics]
+        priority: 1
+      - id: pix_2
+        text: "Implemented field selection, filtering and aggregation logic for line, bar and pie charts."
+        tags: [frontend, analytics, fullstack]
+        priority: 1
+      - id: pix_3
+        text: "Designed reusable interfaces and generic data models with React Context."
+        tags: [frontend, data-modeling]
+        priority: 2
+      - id: pix_4
+        text: "Developed a REST API for CRUD operations and dashboard configuration."
+        tags: [backend, api]
+        priority: 2
+
+  - id: exp_processlab
+    role: "Production Planning Analyst (Intern)"
+    organization: "ProcessLab Consulting"
+    location: "Guimaraes, Portugal"
+    start: 2024-02
+    end: 2024-10
+    type: "internship"
+    stack: ["SAP (SOP, MRP, PP)", "Excel"]
+    bullets:
+      - id: proc_1
+        text: "Configured SAP SOP, MRP and PP modules for a fictional bicycle manufacturer."
+        tags: [sap, erp, data-modeling, business-process]
+        priority: 1
+      - id: proc_2
+        text: "Mapped assembly workflows from material sourcing through final delivery."
+        tags: [business-process, erp]
+        priority: 2
+      - id: proc_3
+        text: "Designed a centralized data model for facilities, machinery, employees and warehouses."
+        tags: [data-modeling, erp]
+        priority: 3
+      - id: proc_4
+        text: "Created structured Excel datasets for materials, components and business attributes."
+        tags: [data-modeling, analytics]
+        priority: 4
+
+projects:
+  - id: proj_taskflow
+    name: "TaskFlow - Task Management Platform"
+    team: "University team project, 4 people"
+    my_role: "Backend routes and controllers, React page structure and automated tests."
+    stack:
+      [
+        "Node.js",
+        "Express",
+        "React",
+        "Vite",
+        "PostgreSQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "GitHub Actions",
+        "Vitest",
+        "Supertest",
+      ]
+    repo: "https://github.com/alex-morgan-example/taskflow"
+    bullets:
+      - id: task_1
+        text: "Contributed to a REST microservices platform for tasks, documents and activity tracking."
+        tags: [microservices, backend, devops, teamwork]
+        priority: 1
+      - id: task_2
+        text: "Implemented backend routes and controllers and established React frontend page structure."
+        tags: [backend, frontend, api, teamwork]
+        priority: 1
+      - id: task_3
+        text: "Wrote unit and integration tests with Vitest and Supertest."
+        tags: [testing, backend]
+        priority: 2
+      - id: task_4
+        text: "Participated in authentication and notification integration."
+        tags: [security, backend]
+        priority: 3
+
+  - id: proj_fleet
+    name: "FleetTrip - Android Trip Tracker"
+    status: "In development."
+    include_in_cv: false
+    include_when: "Repository is public and its setup documentation is complete."
+    team: "Solo project"
+    stack:
+      ["Java", "Android Studio", "Cloud Firestore", "Firebase Authentication", "Firebase Cloud Messaging"]
+    bullets:
+      - id: fleet_1
+        text: "Built an Android app in Java for users to log trips and refuelling events."
+        tags: [java, android, firebase, solo]
+        priority: 1
+      - id: fleet_2
+        text: "Stored records in Cloud Firestore with role-based access."
+        tags: [firebase, database, solo]
+        priority: 2
+      - id: fleet_3
+        text: "Implemented login, registration, logout and day/night themes."
+        tags: [android, solo]
+        priority: 3
+      - id: fleet_4
+        text: "Added Firestore security rules requiring authentication and restricting record access."
+        tags: [security, firebase, solo]
+        priority: 2
+    not_yet_built: ["advanced settings screen", "administrator account management"]
+
+  - id: proj_vision
+    name: "Component Vision - Electrical Component Detection"
+    team: "University group project"
+    project_description: "Team project to detect and identify electrical components in recorded video using C/C++ and OpenCV."
+    my_role: "Contributed to segmentation, bounding-box drawing, component counting and screen overlays."
+    confirmed_status: "Tested on one recorded clip supplied for the course. Do not claim real-time or live-camera operation."
+    include_in_cv: false
+    stack: ["C", "C++", "OpenCV", "course image-processing library"]
+    bullets:
+      - id: vis_1
+        text: "Worked on colour segmentation and bounding-box drawing to locate components in video frames."
+        tags: [computer-vision, c-cpp, teamwork]
+        priority: 2
+      - id: vis_2
+        text: "Implemented a colour calculator that converts detected colour-band values into a component value."
+        tags: [computer-vision, c-cpp, teamwork]
+        priority: 3
+      - id: vis_3
+        text: "Contributed to component counting and OpenCV text overlays."
+        tags: [computer-vision, c-cpp, teamwork]
+        priority: 2
+
+  - id: proj_thesis
+    name: "Master's research project (in progress)"
+    team: "Solo research project"
+    status: "Proposal stage. No model has been trained and no study results have been collected."
+    allowed_verbs: ["studying", "proposing", "planning", "designing"]
+    forbidden_verbs: ["built", "developed", "trained", "achieved", "results show"]
+    stack_planned: ["Python", "OSMnx", "SUMO", "scipy", "custom routing graph"]
+    stack_used_so_far: []
+    bullets:
+      - id: thesis_1
+        text: "Planning a study of how travel time is traded for smoother and quieter routes using a conditional logit model."
+        tags: [ai, ml, research, solo]
+        priority: 1
+      - id: thesis_2
+        text: "Designing a route-comfort score based on corner angle, street type, traffic and lane width."
+        tags: [ai, ml, research, data-modeling]
+        priority: 2
+        note: "Present the method as planned, not completed."
+
+education:
+  - id: edu_msc
+    degree: "MSc in Computer Systems Engineering (ongoing)"
+    institution: "Polytechnic University Example, Braga"
+    start: 2025-09
+    end: present
+    expected_end: "July 2027"
+  - id: edu_bsc
+    degree: "BSc in Computer Systems Engineering"
+    institution: "Polytechnic University Example, Braga"
+    start: 2021-09
+    end: 2024-07
+    grade: "13/20"
+    show_grade: false
+    coursework_tagged_on_linkedin:
+      [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Warehousing",
+        "Statistics",
+        "Linear Algebra",
+        "Computer Vision",
+        "Embedded Systems",
+      ]
+
+# Levels indicate where a skill was used, not an expertise percentage.
+# internship = used in an internship | project = used in a project |
+# team = used within a team | coursework = university only |
+# learning = in progress.
+skills:
+  languages:
+    - { name: "JavaScript", level: internship }
+    - { name: "TypeScript", level: internship }
+    - { name: "SQL", level: internship }
+    - { name: "PL/SQL", level: internship }
+    - { name: "HTML/CSS", level: internship }
+    - { name: "Python", level: project, note: "Intermediate" }
+    - { name: "Java", level: project, note: "Mobile and university work" }
+    - { name: "C/C++", level: coursework }
+    - { name: "C#", level: coursework }
+  frontend_backend:
+    - { name: "React", level: internship }
+    - { name: "Node.js", level: internship }
+    - { name: "Express", level: internship }
+    - { name: "Oracle APEX", level: internship }
+    - { name: "Vite", level: team }
+    - { name: "REST API design", level: internship }
+    - { name: "Microservices", level: team }
+    - { name: "ASP.NET Web API", level: coursework }
+    - { name: "FastAPI", level: coursework }
+    - { name: "Android (Java)", level: project }
+  data:
+    - { name: "Oracle Database", level: internship }
+    - { name: "PostgreSQL", level: team }
+    - { name: "MongoDB", level: team }
+    - { name: "Cloud Firestore", level: project }
+    - { name: "SQL Server", level: coursework }
+    - { name: "ETL", level: coursework }
+    - { name: "Power BI", level: coursework }
+  devops_testing:
+    - { name: "Docker", level: team }
+    - { name: "Kubernetes", level: team, note: "University team usage" }
+    - { name: "GitHub Actions (CI/CD)", level: team }
+    - { name: "Vitest", level: team }
+    - { name: "Supertest", level: team }
+    - { name: "Git", level: internship }
+  other:
+    - { name: "SAP (SOP, MRP, PP)", level: internship }
+    - { name: "OpenCV", level: project, note: "Frame handling and text overlays" }
+    - { name: "UML", level: coursework }
+    - { name: "Excel", level: internship }
+
+languages_spoken:
+  - { name: "Portuguese", level: "Native" }
+  - { name: "English", level: "Professional", cefr: "C1 (self-assessed)" }
+
+certifications:
+  held: []
+  planned:
+    - "Oracle APEX Developer Professional (sample certification)"
+
+fact_registry:
+  numbers_allowed:
+    - { value: 18, about: "tables in the Northstar Oracle database" }
+    - { value: 3, about: "chart types in the Pixelworks dashboard" }
+    - { value: 5, about: "aggregation options in the Pixelworks dashboard" }
+    - { value: 3, about: "internships" }
+    - { value: 4, about: "people in the TaskFlow team" }
+  employers_allowed:
+    ["Northstar Research Lab", "Pixelworks Solutions", "ProcessLab Consulting", "GreenCycle Cooperative"]
+
+do_not_claim:
+  - "Real-time analytics in the Pixelworks dashboard"
+  - "The Pixelworks prototype was deployed or used by real users"
+  - "The Northstar application is in production use"
+  - "Alex designed the complete TaskFlow architecture alone"
+  - "Professional Java backend or Spring Boot experience"
+  - "Professional AI/ML experience or a trained thesis model"
+  - "Any metric not listed in fact_registry"
+  - "FleetTrip on the CV while the repository is private"
+  - "Component Vision was live-camera or real-time"
