@@ -15,15 +15,19 @@ function withChange(mutate: (m: any) => void): string {
 
 // Test suite for the parseMaster function
 describe("parseMaster", () => {
-  it("accepts the sample file", () => {
-    expect(() => parseMaster(stringify(base))).not.toThrow();
+  //Test 1: Verifies if parseMaster is able to accept the sample file
+  it("stringifies the sample file correctly", () => {
+    const master = parseMaster(stringify(base));
+    expect(master.profile.name).toBe("Alex Morgan");
   });
 
+  //Test 2: Verifies if parseMaster rejects a file lacks the value of the 'profile.name' argument and indicates where the error is
   it("rejects a file without profile.name and says where", () => {
     const text = withChange((m) => delete m.profile.name);
     expect(() => parseMaster(text)).toThrow("profile.name");
   });
 
+  //Test 3: Verifies if parseMaster rejects a bullet with priority level 9(maxes out at 5)
   it("rejects a bullet with priority 9", () => {
     const text = withChange((m) => (m.experience[0].bullets[0].priority = 9));
     expect(() => parseMaster(text)).toThrow("priority");
@@ -32,6 +36,7 @@ describe("parseMaster", () => {
 
 // Test suite for the loadMaster function
 describe("loadMaster", () => {
+  //Test 1: Verifies if loadMaster is able to load the sample file
   it("loads the sample file", () => {
     expect(() => loadMaster("data/sample_master_cv.yaml")).not.toThrow();
   });

@@ -4,6 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "hello.ts": "npx tsx src/hello.ts",
     "test": "vitest run"
   },
   "repository": {

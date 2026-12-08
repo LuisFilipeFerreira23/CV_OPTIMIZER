@@ -1,24 +1,20 @@
-import { loadMaster } from "./schema";
+import { chatJson } from "./ollama";
+import { z } from "zod";
 
-const master = loadMaster("data/sample_master_cv.yaml");
-//Get user name from the master_cv provided
-console.log(master.profile.name);
-
-// Fetch request using the 'qwen3.14b' model
-const res = await fetch("http://localhost:11434/api/chat", {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({
-    model: "qwen3:14b",
-    stream: false,
-    think: false,
-    options: { num_ctx: 8192 },
-    messages: [{ role: "user", content: "Reply with the single word: ready" }],
-  }),
+// Create a schema with a zod object
+const schema = z.object({
+  word: z.string(),
 });
 
-// Receive the data and parse it as JSON
-const data = await res.json();
+//Create a request by running chatJson and passing an object with, model, system,user, schema and jsonSchema
+//This is a real call to the local model so it need Ollama running
+const res = await chatJson({
+  model: "qwen3:14b",
+  system: "Answer with JSON only.",
+  user: "Return the word ready",
+  schema,
+  jsonSchema: z.toJSONSchema(schema),
+});
 
-//Log the content from the data
-console.log("Model:", data.message.content);
+//Log the result
+console.log("result:", res);
